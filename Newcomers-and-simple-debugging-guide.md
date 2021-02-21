@@ -1,5 +1,8 @@
 # Newcomers and simple debugging guide
 
+**_Attention: This is not a complete guide for running your node, this is only a newcomers guide and simple debugging, for more information please visit https://github.com/Ben10Brasileiro/raspiblitz/wiki/Newcomers-and-simple-debugging-guide/_edit#support-plataforms_**
+
+## Objective of why to DIY your node and donations to support the project
 This guide is destined to newcomers and anyone who rans into a problem and doesn't know how to solve it.
 The criteria for the items here are the frequent occurence of new Blitzers asking this things, the importance of them to learn basic Blitz and Linux commands.
 
@@ -7,10 +10,13 @@ If you have and issue, question, doubt, information, suggestion, check first the
 
 Raspiblitz is enhancing, open source, excellent project, it may have some bugs, but that´s because it´s new. Constant development, enhancing, and you also will get better by learning to manange your own node, learning linux, learning command lines.
 
-You can optionally support the developers by donating via Lightning to pay a beer when Hackaton happens.
+You can optionally support the developers by donating via Lightning to pay a beer when Hackaton happens, paying costs of development, vpn, time: 
+* Rootzoll: https://tallyco.in/s/r5lx23/
+* Openoms: https://paynym.is/+youngsky71a
+
 There are other ways of helpig the Raspiblitz project, you can test the Release Candidates of a new version to be implemented on your Pi (if you have a spare testing node preferably), check if everything is working, all the services, screen, commands.
 
-
+## Support plataforms
 If you ran into any issues, use this basic guide, search for related issues github, main Raspiblitz telegram groupd, RaspiblitzFAQ also on telegram and Raspiblitz tem on keybase. Important notice: our team is runned by volunteers, this means that no one have the obligation to respond to you at the exact time you ask, but we are very happy to help you if needed. If you have any doubt:
 
 --> DIY research:
@@ -25,15 +31,14 @@ If you ran into any issues, use this basic guide, search for related issues gith
 * Keybase: https://keybase.io/team/raspiblitz
 
 
-## Hardware needed:
+## Hardware problems:
 Issues: not recognizing hdd/ssd, not mounted, taking too long to sync
 https://github.com/rootzoll/raspiblitz#hardware-needed
 It's important to buy the same brand and models, as other other models and brands may not work. 
 These parts were chosen due to have passed multiple users testing, proving reliability.
 If you don't have the hardware pieces to deliver to your region, try your best to find local vendors selling the same hardware especifications.
 
-
-**Prefer this type of hardware (This is not all the hardware, just what you want to look for when buying one)**
+**Prefer this type of hardware (This is not all the hardware, just what you need to look for when buying one)**
 * SSD 1TB with UASP and TRIM (it is no recommended to use less than 1TB)
 * SSD connector with UASP and TRIM support (faster and reliable)
 * UPS with usb power chute (safely shutdown the Blitz when there is power cut and you don't even have to move a finger)
@@ -41,8 +46,8 @@ If you don't have the hardware pieces to deliver to your region, try your best t
 * HEATSINK (make you hardware cooler to avoid throttling and extending its life) (can use fan if you want, but it causes noise)
 
 
-_Old hardware and poor hardware could increase the likelyhood to something unwanted happening to your node, so avoid this:_
-_HDD, cheap powersupply, no heatsink, no UPS, older model of Pi such as RPI3_
+_Old hardware and chepear hardware could increase the likelyhood of something unwanted happening to your node, so avoid this:_
+_HDD, not using the recommended drive case, cheap powersupply, no heatsink, no UPS, older model of Pi such as RPI3_
 
 
 ## Flash microSD card with the new image
@@ -110,27 +115,29 @@ I don't know how to solve this, run `/home/admin/XXdebugLogs.sh | nc termbin.com
 ## Services
 Suggestions: Install one by one, wait until 1 service is finished downloadind and idexing, so you don't overload the Pi.
 * If you ran into a problem involving a service you can check running `debug`
-* But if you want specific service debugging (change SERVICE with the specific service name): `sudo systemctl status SERVICE`
+* But if you want specific service debugging (change SERVICE with the specific service name shown below): `sudo systemctl status SERVICE`
 * If service is down/inactive `sudo systemctl restart SERVICE`
 * For the logs of a service run `sudo journalctl -u SERVICE -b --no-pager -n20`
 
-Raspiblitz built-in services (when mentioning services on code, RTL is capital letter but all the others aren't):
-ElectRS, RTL, ThunderHub, BTCPayServer, LNbits, BTC-RPC-Explorer, Specter, Mempool, JoinMarket, Loop, Balance of Satoshis, Faraday, Pool, PyBlock, lndmanage, Sphinx-Relay
+--> Service Name Some services you can choose to connect, substitute for the SERVICE below:
+bitcoind, lnd, nginx, litd, btcpayserver, electrs, mempool, thunnderhub... and much more.
 
-Some services you can choose to connect, substitute for the SERVICE below:
-bitcoind, lnd, litd, thunderhub, electrs, mempool, joinmarket... and much more.
 
 ## Debugging services / daemons / webpages not loading
---Tip: if you change "restart" with "status", you will get the current status of and logs of the chosen service
+--> Tip: if you change "restart" with "status", you will get the current status of and logs of the chosen service
 * `sudo nginx -t` -> Chech nginx configuration file
 * `sudo systemctl restart nginx` -> Restart nginx
 * `sudo systemctl restart SERVICE` -> Restart defined server
 
 
-## QR code problems
+## QR code stuck on LCD screen / doesn't fit / too big
 * If the QR code doesn't disappear on the LCD screen run `sudo pkill fbi`
 * Mac or Linux: `Ctrl-` to minimize and `Ctrl+` to maximize
-* QR too big Windows: `lndconnect -j > /var/cache/raspiblitz/mobileWallet.txt` and then `qrencode -t ansiutf8 < "/var/cache/raspiblitz/zeus.txt"`. 
+* QR too big Windows: 
+```
+lndconnect -j > /var/cache/raspiblitz/mobileWallet.txt
+qrencode -t ansiutf8 < /var/cache/raspiblitz/mobileWallet.txt
+```
 
 ## Main Blitz commands
 * `raspiblitz` or `blitz` -> When tip_synced=0 will be shown the scanning and syncing screen of bitcoin and lightning. When tip_synced=1 will have the same efect as the command menu below.
