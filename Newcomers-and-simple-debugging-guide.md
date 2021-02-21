@@ -62,7 +62,7 @@ When should I do this: New releases comes with additional features, services, pa
 https://github.com/rootzoll/raspiblitz/blob/v1.6/README.md#updating-raspiblitz-to-new-version
 1. Menu > Update > Release (This will make a full backup of your lnd)
 1. Wait 10 seconds after the is turned off (LCD screen will be white) to turn of the power and flash you microSD card with the new image.
-1. Do as instructed above https://github.com/Ben10Brasileiro/raspiblitz/wiki/Newcomers-and-simple-debugging-guide/_edit#flash-microsd-card-with-the-new-image
+1. Do as instructed above https://github.com/Ben10Brasileiro/raspiblitz/wiki/Newcomers-and-simple-debugging-guide#flash-microsd-card-with-the-new-image
 
 
 ## Hangs on boot , cannot start the Blitz (Screen remains black, white, i2c /dev entries driver)
