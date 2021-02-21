@@ -1,11 +1,11 @@
 # Newcomers and simple debugging guide
 
-This guide is destined to newcomers and anyone who rans into a problem and doesnt know how to solve it.
+This guide is destined to newcomers and anyone who rans into a problem and doesn't know how to solve it.
 The criteria for the items here are the frequent occurence of new Blitzers asking this things, the importance of them to learn basic Blitz and Linux commands.
 
 If you have and issue, question, doubt, information, suggestion, check first the github FAQ, github Issues, the Telegram group, the FAQ telegram group, and search for key words of the problem you are having. Normally it will be solved by searching and testing. You will learn along the way. But, if none of the prented issues are related to you, then you can open send a message to the Telegram group. If none of the answers solve a problem, create New Issue on github, providing all the information you have about what happened. The best learning method to solve your problems, would be to DIY, which is the purpose of this Raspiblitz full-node, its DIY.
 
-Raspiblitz is enhancing, open source, excellent project, it may have some bugs, but that´s because it´s new. Over time it´s developing, getting much better, and you also will get better by learning to manange your own node, learning linux, learning command lines.
+Raspiblitz is enhancing, open source, excellent project, it may have some bugs, but that´s because it´s new. Constant development, enhancing, and you also will get better by learning to manange your own node, learning linux, learning command lines.
 
 You can optionally support the developers by donating via Lightning to pay a beer when Hackaton happens.
 There are other ways of helpig the Raspiblitz project, you can test the Release Candidates of a new version to be implemented on your Pi (if you have a spare testing node preferably), check if everything is working, all the services, screen, commands.
@@ -37,7 +37,7 @@ If you don't have the hardware pieces to deliver to your region, try your best t
 * SSD 1TB with UASP and TRIM (it is no recommended to use less than 1TB)
 * SSD connector with UASP and TRIM support (faster and reliable)
 * UPS with usb power chute (safely shutdown the Blitz when there is power cut and you don't even have to move a finger)
-* POWERSUPPLY 3.0 A (dont go cheap, on this, as it maintains all the energy to operate your node)
+* POWERSUPPLY 3.0 A (don't go cheap, on this, as it maintains all the energy to operate your node)
 * HEATSINK (make you hardware cooler to avoid throttling and extending its life) (can use fan if you want, but it causes noise)
 
 
@@ -91,7 +91,7 @@ network={
 ```
 
 ## BTC sync and LN scan
-Lightning scan stays at 0.01% but Blockchain is syncing. Dont worry, lightning scan will only start when the bitcoin blockchain completes (100.00%)
+Lightning scan stays at 0.01% but Blockchain is syncing. Don't worry, lightning scan will only start when the bitcoin blockchain completes (100.00%)
 If you think bitcoin blockchain is not syncing, you can check on `debug`
 To check ammount of btc peers connected to you run `bitcoin-cli getconnectioncount`
 
@@ -108,7 +108,7 @@ I don't know how to solve this, run `/home/admin/XXdebugLogs.sh | nc termbin.com
 
 
 ## Services
-Suggestions: Install one by one, wait until 1 service is finished downloadind and idexing, so you dont overload the Pi.
+Suggestions: Install one by one, wait until 1 service is finished downloadind and idexing, so you don't overload the Pi.
 * If you ran into a problem involving a service you can check running `debug`
 * But if you want specific service debugging (change SERVICE with the specific service name): `sudo systemctl status SERVICE`
 * If service is down/inactive `sudo systemctl restart SERVICE`
@@ -133,7 +133,7 @@ bitcoind, lnd, litd, thunderhub, electrs, mempool, joinmarket... and much more.
 * QR too big Windows: `lndconnect -j > /var/cache/raspiblitz/mobileWallet.txt` and then `qrencode -t ansiutf8 < "/var/cache/raspiblitz/zeus.txt"`. 
 
 ## Main Blitz commands
-* `raspiblitz` or `blitz` -> On initial block download will be shown the scanning and syncing screen of bitcoin and lightining. Later will have the same efect as the command status below.
+* `raspiblitz` or `blitz` -> When tip_synced=0 will be shown the scanning and syncing screen of bitcoin and lightning. When tip_synced=1 will have the same efect as the command menu below.
 * `status` -> Show hardware, software, addresses, wallet information an status
 * `menu` or `bash` -> Show menu
 * `debug` -> Debug presenting all essential logs
