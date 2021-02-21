@@ -1,0 +1,1 @@
+The links that refer to my wiki will need to be updated to the main rootzoll/raspiblitz wiki
