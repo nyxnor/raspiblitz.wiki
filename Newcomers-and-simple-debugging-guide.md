@@ -60,9 +60,9 @@ When should you do this: When there is a new release, when you ran into a proble
 ## Update you Raspiblitz for a new realease
 When should I do this: New releases comes with additional features, services, patches and bug fixes, update when you are confortable with the code that will be running in your machine. Auto update is not secure, all the Raspiblitz updates are made by you the user for security, don't trust us, verify.
 https://github.com/rootzoll/raspiblitz/blob/v1.6/README.md#updating-raspiblitz-to-new-version
-1. Menu > Update > Release
+1. Menu > Update > Release (This will make a full backup of your lnd)
 1. Wait 10 seconds after the is turned off (LCD screen will be white) to turn of the power and flash you microSD card with the new image.
-1. Do as instructed on the Flash microSD card topic
+1. Do as instructed above https://github.com/Ben10Brasileiro/raspiblitz/wiki/Newcomers-and-simple-debugging-guide/_edit#flash-microsd-card-with-the-new-image
 
 
 ## Hangs on boot , cannot start the Blitz (Screen remains black, white, i2c /dev entries driver)
