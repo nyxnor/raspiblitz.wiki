@@ -20,7 +20,7 @@ Total cost: 90+45+7 = 142
 - HDD: Seagate BarraCuda 1TB Internal Hard Drive HDD – 2.5" SATA ST1000DMZ10/DM010
 
 --> HDD Case: https://www.amazon.com/ORICO-USB3-0-External-Enclosure-Supported/dp/B01M08LCXW/ref=sr_1_5?crid=2HAH9B8I87WSI&dchild=1&keywords=hdd+enclosure+3.5+usb+3.0&qid=1613951834&sprefix=HDD+ENCLOSURE+3.%2Caps%2C258&sr=8-5
-- SSD CASE usb 3.0 for 2.5" SATA III UASP
+- HDD CASE usb 3.0 for 2.5" SATA III UASP
 
 
 ## Overkill (Look into my blood roots)
