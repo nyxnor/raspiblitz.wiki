@@ -26,6 +26,8 @@ Total cost: 90+45+7 = 142
 ## Overkill (Look into my blood roots)
 Total cost: 120+190+22+50+40 = 422 USD
 
+* Need to change the kit for specifie times when I have time
+
 --> RPI KIT: https://www.amazon.com/dp/B08956GVXN/ref=twister_B07V2B422Q?_encoding=UTF8&psc=1
 * Raspberry Pi 4 8GB Model B with 1.5GHz 64-bit quad-core CPU (8GB RAM)
 * 32GB Samsung EVO+ Micro SD Card (Class 10) Pre-loaded with NOOBS
